@@ -1,4 +1,4 @@
-[[Projekt-Setup]]
-[[Glossar]]
-[[diagrams]]
-[[]]
+## [[Projekt‐Setup]]
+## [[Glossar]]
+### [[diagrams]]
+
