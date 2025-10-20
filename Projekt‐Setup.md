@@ -1,1 +1,0 @@
-*Frameworks, Technologien, Struktur(en) etc.*
