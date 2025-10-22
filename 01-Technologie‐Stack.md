@@ -13,6 +13,8 @@ orientiert sich an [Angular Essentials](https://angular.dev/essentials/component
 
 und [Best Practices](https://www.devacetech.com/insights/angular-project-structure-best-practices)
 
+
+
 ***
 # Backend
 ### Maven
