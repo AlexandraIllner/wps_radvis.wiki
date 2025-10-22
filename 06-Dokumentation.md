@@ -1,6 +1,7 @@
 # Hauptmodule/-components (?)
 
 # Aufbau Frontend
+[Struktur](https://github.com/AlexandraIllner/wps_radvis/wiki/01-Technologie%E2%80%90Stack#vorschlag-projektstruktur)
 ## Angular-Module/Components
 ## Routing
 ## Services
