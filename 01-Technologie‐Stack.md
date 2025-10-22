@@ -27,7 +27,9 @@ src/
  │    │     │     │     ├── description-field.component.ts
  │    │     │     │     ├── submit-button.component.ts
  │    │     │     └── report.service.ts
+ |    |     └── photo/         # Photo-Features (Modul-Struktur wie report/)
  │    │     └── map/           # zukünftige Standort-/Kartenfeatures
+ |    |
  │    └── app.module.ts
  ├── assets/
  └── environments/
