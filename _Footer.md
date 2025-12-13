@@ -2,7 +2,6 @@ Dieses Wiki dient als **übersichtliche Projektdokumentation** für das Projekt 
 
 Hier werden **fachliche Hintergründe, Begriffe, Architekturübersichten und Projektentscheidungen**
 dokumentiert. Das Wiki richtet sich an:
-- neue Teammitglieder
 - Stakeholder
 - Prüfer:innen
 
