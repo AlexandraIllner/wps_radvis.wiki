@@ -1,6 +1,6 @@
 ### RadVIS
 
-**RadVIS **ist eine Webanwendung zur Meldung und Verwaltung von Mängeln an der Fahrradinfrastruktur.
+**RadVIS** ist eine Webanwendung zur Meldung und Verwaltung von Mängeln an der Fahrradinfrastruktur.
 
 ## Öffentlicher Bereich
 
