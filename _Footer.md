@@ -1,4 +1,4 @@
-Dieses Wiki dient als **übersichtliche Projektdokumentation** für das Projekt **RadVIS**.
+## Dieses Wiki dient als **übersichtliche Projektdokumentation** für das Projekt **RadVIS**.
 
 Hier werden **fachliche Hintergründe, Begriffe, Architekturübersichten und Projektentscheidungen**
 dokumentiert. Das Wiki richtet sich an:
@@ -18,3 +18,8 @@ dokumentiert. Das Wiki richtet sich an:
   → in diesem Wiki
 
 Das Wiki ersetzt **keine technische Dokumentation**, sondern ergänzt sie.
+
+## Was ist RadVIS?
+
+RadVIS ist eine Webanwendung zur Erfassung und Verwaltung von Mängeln an der Fahrradinfrastruktur.
+Bürger:innen können Mängel melden, während Mitarbeitende diese prüfen, verwalten und weiterverarbeiten.
