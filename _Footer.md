@@ -6,6 +6,11 @@ dokumentiert. Das Wiki richtet sich an:
 - Prüfer:innen
 - Entwickler:innen
 
+## Was ist RadVIS?
+
+RadVIS ist eine Webanwendung zur Erfassung und Verwaltung von Mängeln an der Fahrradinfrastruktur.
+Bürger:innen können Mängel melden, während Mitarbeitende diese prüfen, verwalten und weiterverarbeiten.
+
 ## Wo finde ich was?
 
 - **Technische Dokumentation & Setup**  
@@ -19,7 +24,3 @@ dokumentiert. Das Wiki richtet sich an:
 
 Das Wiki ersetzt **keine technische Dokumentation**, sondern ergänzt sie.
 
-## Was ist RadVIS?
-
-RadVIS ist eine Webanwendung zur Erfassung und Verwaltung von Mängeln an der Fahrradinfrastruktur.
-Bürger:innen können Mängel melden, während Mitarbeitende diese prüfen, verwalten und weiterverarbeiten.
