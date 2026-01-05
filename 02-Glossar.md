@@ -3,20 +3,19 @@
 **RadVIS** ist eine Webanwendung zur Meldung und Verwaltung von Mängeln an der Fahrradinfrastruktur.
 
 ### Öffentlicher Bereich
-
 Der öffentliche Bereich von RadVIS richtet sich an Bürger:innen.
 Hier können Mängel an der Fahrradinfrastruktur gemeldet werden.
 Die Darstellung orientiert sich an bekannten Anwendungen wie dem
 [Radroutenplaner BW](https://www.radroutenplaner-bw.de/)
 .
 
-### Interner Bereich
+***
 
+### Interner Bereich
 Der interne Bereich richtet sich an Mitarbeitende von Verwaltungen oder zuständigen Stellen.
 Hier werden gemeldete Mängel eingesehen, verwaltet und für die weitere Bearbeitung genutzt.
 
 ### Mängelkategorien
-
 Mängelkategorien beschreiben die Art eines gemeldeten Problems an der Fahrradinfrastruktur.
 Aktuell werden folgende Kategorien unterschieden:
 
