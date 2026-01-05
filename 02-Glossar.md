@@ -8,9 +8,7 @@ Hier können Mängel an der Fahrradinfrastruktur gemeldet werden.
 Die Darstellung orientiert sich an bekannten Anwendungen wie dem
 [Radroutenplaner BW](https://www.radroutenplaner-bw.de/)
 .
-
 ***
-
 ### Interner Bereich
 Der interne Bereich richtet sich an Mitarbeitende von Verwaltungen oder zuständigen Stellen.
 Hier werden gemeldete Mängel eingesehen, verwaltet und für die weitere Bearbeitung genutzt.
