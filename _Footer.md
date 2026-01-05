@@ -4,6 +4,7 @@ Hier werden **fachliche Hintergründe, Begriffe, Architekturübersichten und Pro
 dokumentiert. Das Wiki richtet sich an:
 - Stakeholder
 - Prüfer:innen
+- Entwickler:innen
 
 ## Wo finde ich was?
 
