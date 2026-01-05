@@ -1,35 +1,28 @@
-# RadVIS-Mangelmelder
-Web-App zum Melden von Mängeln an der Radverkehrsinfrastruktur, die sich in vorhandenes Projekt [radvisnetz-radnetz](https://www.radroutenplaner-bw.de/radvis?infrastrukturen=%5B%22radvis-infrastrukturen:radvisnetz-radnetz%22%5D&hintergrund=%22osm%22) einfügt und die [Meldeplattform](https://www.radroutenplaner-bw.de/meldeplattform) ersetzen kann.
+## Zweck
+Dieses Projekt ist im Rahmen der Projektarbeit im 5. Fachsemester an der HTW Berlin entstanden.
+Die Zusammenarbeit mit externen Stakeholdern und realen Aufträgen dient der praxisnahen Anwendung von im Studium erlernten Kenntnissen sowie der Sammlung erster Erfahrungen in der Berufswelt als Entwickler:innen.
 
-## Features für externe User:innen (Personen, die Radwege nutzen)
+Ziel des Projekts ist die Entwicklung einer Webanwendung zur Meldung und Verwaltung von Mängeln an der Fahrradinfrastruktur.
+Bürger:innen sollen auf einfache Weise Schäden melden können, während zuständige Stellen eine strukturierte und nachvollziehbare Grundlage für die weitere Bearbeitung erhalten.
 
-### Sprint 1 (Mangel melden: Kategorie oder Beschreibung, absenden)
-0. mobile first-Ansatz, responsive design
-1. Header mit Logo und Text, Platzhalter für Menü (?)
-2. Begrüßungstext 'Hier können Sie einen Mangel an der Radverkehrsinfrastruktur melden.'
-3. Auswahlmöglichkeit für 'Mangelkategorie' mit Optionen aus Backend
-4. Textfeld für 'Beschreibung des Mangels'
-5. 'Mangel absenden'-Button
+## Inhalt
 
-<img width="454" height="809" alt="US1" src="https://github.com/user-attachments/assets/ebc7da30-f412-4ffb-9266-23aae29ac802" />
+### Problemstellung
 
+_Beispiel:_
 
-### Sprint 2 (Foto aufnehmen, Foto hochladen, absenden)
-6. aus der App heraus ein Foto aufnehmen
-7. ein Foto aus Galerie hochladen
-8. Foto teilen (innerhalb des 'Mangel absenden'-Prozesses)
-<img width="454" height="809" alt="US2" src="https://github.com/user-attachments/assets/8ffe8f72-b9fe-49de-9e2e-bbe6c631dec7" />
+Schäden an der Fahrradinfrastruktur werden häufig unstrukturiert oder gar nicht erfasst.
+Dies erschwert die Planung, Priorisierung und Nachverfolgung von Maßnahmen.
 
+### Ziel des Projekts
 
-### Sprint 4 (eigenen Standort auf OSM-Karte anzeigen)
-<img width="456" height="809" alt="US4" src="https://github.com/user-attachments/assets/abcf81e0-b7e7-4db0-adb7-a6506fe9e7e3" />
+_Beispiel_:
 
+Ziel von RadVIS ist es, einen zentralen digitalen Meldeprozess bereitzustellen,
+der sowohl Bürger:innen als auch Mitarbeitende unterstützt.
 
-### Sprint 5 (Mangel-Meldung mit eigenem Standort teilen, Punkt auf OSM-Karte markieren & teilen)
-<img width="456" height="809" alt="US5" src="https://github.com/user-attachments/assets/7e7b50a2-5e75-46fb-95e7-6cb8382f8480" />
+Zielgruppen
 
+- Bürger:innen
 
-## Features für interne User:innen (Personen, die Radverkehrsinfrastruktur verwalten)
-
-### Sprint 3 (interne Ansicht, Mängel-Einträge bearbeiten)
-tbc
+- Mitarbeitende (z. B. Straßenverkehrsbehörde)
