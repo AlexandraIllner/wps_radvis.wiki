@@ -46,41 +46,32 @@ Bürger:innen nutzen den öffentlichen Bereich von RadVIS, um Mängel an der Fah
 
 - Mangel auswählen (Kategorie)
 - Beschreibung hinzufügen
+- Ort festlegen
+- Meldung absenden
+- Mitarbeitende
 
-Ort festlegen
+Mitarbeitende nutzen den internen Bereich von **RadVIS** zur **Bearbeitung der eingegangenen Meldungen**.
 
-Meldung absenden
+### Fachliche Aufgaben:
 
-Mitarbeitende
+- Meldungen einsehen
+- Meldungen priorisieren
+- Grundlage für weitere Maßnahmen schaffen
 
-Mitarbeitende nutzen den internen Bereich von RadVIS zur Bearbeitung der eingegangenen Meldungen.
+## Fachliche Prozesse
+### Mangel melden
 
-Fachliche Aufgaben:
+1. Eine Bürger:in erkennt einen Mangel an der Fahrradinfrastruktur
+2. Der Mangel wird über RadVIS gemeldet
+3. Die Meldung wird gespeichert und steht im internen Bereich zur Verfügung
 
-Meldungen einsehen
+### Mangel verwalten
 
-Meldungen priorisieren
+1. Mitarbeitende rufen gemeldete Mängel auf
+2. Meldungen werden gesichtet und bewertet
+3. Meldungen dienen als Entscheidungsgrundlage für weitere Maßnahmen
 
-Grundlage für weitere Maßnahmen schaffen
+### Abgrenzung
 
-Fachliche Prozesse
-Mangel melden
-
-Eine Bürger:in erkennt einen Mangel an der Fahrradinfrastruktur
-
-Der Mangel wird über RadVIS gemeldet
-
-Die Meldung wird gespeichert und steht im internen Bereich zur Verfügung
-
-Mangel verwalten
-
-Mitarbeitende rufen gemeldete Mängel auf
-
-Meldungen werden gesichtet und bewertet
-
-Meldungen dienen als Entscheidungsgrundlage für weitere Maßnahmen
-
-Abgrenzung
-
-RadVIS unterstützt die Erfassung und Verwaltung von Mängeln.
+**RadVIS** unterstützt die Erfassung und Verwaltung von Mängeln.
 Die tatsächliche Beseitigung der Mängel oder die operative Planung von Bau- und Reparaturmaßnahmen ist nicht Teil der fachlichen Domäne.
