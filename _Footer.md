@@ -17,7 +17,7 @@ Bürger:innen können Mängel melden, während Mitarbeitende diese prüfen, verw
   → im `README.md` und im `/docs`-Ordner des Repositories
 
 - **Code-nahe Dokumentation**  
-  → direkt im Code (JavaDoc, Kommentare, etc.)
+  → direkt im Code (JavaDoc,JS-Doc, Kommentare)
 
 - **Projektüberblick & Kontext**  
   → in diesem Wiki
