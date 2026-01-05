@@ -17,7 +17,7 @@ Dies erschwert die Planung, Priorisierung und Nachverfolgung notwendiger Maßnah
 Ziel von RadVIS ist es, einen zentralen digitalen Meldeprozess bereitzustellen,
 der sowohl Bürger:innen als auch Mitarbeitende bei der Erfassung, Verwaltung und Auswertung von Mängeln unterstützt.
 
-**Zielgruppen**
+### Zielgruppen
 
 - Bürger:innen
 Meldung von Mängeln an der Fahrradinfrastruktur (z. B. Schlaglöcher, beschädigte Wege)
