@@ -14,7 +14,7 @@ Bürger:innen können Mängel melden, während Mitarbeitende diese prüfen, verw
 ## Wo finde ich was?
 
 - **Technische Dokumentation & Setup**  
-  → im `README.md` und im `/docs`-Ordner des Repositories
+  → im `[README.md](https://github.com/AlexandraIllner/wps_radvis/blob/main/README.md)` und im `[/docs](https://github.com/AlexandraIllner/wps_radvis/tree/main/doc)`-Ordner des Repositories
 
 - **Code-nahe Dokumentation**  
   → direkt im Code (JavaDoc, JS-Doc, Kommentare)
